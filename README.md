@@ -45,6 +45,20 @@ archive/             Legacy single-file snapshot previously on GitHub
 
 ---
 
+## Reviewer launchers (recommended)
+
+```text
+reviewers/
+  00_reviewer_menu.bat / .sh     interactive menu
+  01_run_tests.*                 unit tests
+  02_regenerate_tables.*         rebuild Tables 2–5 / Fig. 4
+  06_run_all_checks.*            tests + regenerate
+  REVIEWER_CHECKLIST.md
+```
+
+Windows: double-click `reviewers/00_reviewer_menu.bat` or `reviewers/06_run_all_checks.bat`.  
+macOS/Linux: `chmod +x reviewers/*.sh && ./reviewers/00_reviewer_menu.sh`
+
 ## Reproduce manuscript tables (no hardware)
 
 ```bash
