@@ -1,0 +1,304 @@
+{
+  "calibrated": true,
+  "shoulder_offset_deg": 0.05382504530736583,
+  "elbow_offset_deg": -0.08761800470183516,
+  "reference_shoulder_deg": 57.6,
+  "reference_elbow_deg": -137.8,
+  "reference_raw_shoulder_deg": 57.54617495469264,
+  "reference_raw_elbow_deg": -137.7123819952982,
+  "upper_length_px_mean": 167.13037873182643,
+  "upper_length_px_std": 0.2608901914689125,
+  "fore_length_px_mean": 174.41336144433757,
+  "fore_length_px_std": 0.1765826859711354,
+  "reference_base_px": [
+    190.23917249358132,
+    320.88615150756715
+  ],
+  "reference_elbow_px": [
+    279.95026057458165,
+    179.86178797921866
+  ],
+  "reference_wrist_px": [
+    309.690641744251,
+    351.6257388656446
+  ],
+  "history": [
+    {
+      "shoulder_offset_deg": -0.0073905305756056805,
+      "elbow_offset_deg": -0.0521372447840065,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.60739053057561,
+      "reference_raw_elbow_deg": -137.747862755216,
+      "upper_length_px_mean": 167.31935800594607,
+      "upper_length_px_std": 0.018458863553935438,
+      "fore_length_px_mean": 174.26999207988345,
+      "fore_length_px_std": 0.14335489782607042,
+      "reference_base_px": [
+        190.2777479092822,
+        321.1459585878981
+      ],
+      "reference_elbow_px": [
+        279.92375713558994,
+        180.1418508441076
+      ],
+      "reference_wrist_px": [
+        309.6395785867346,
+        351.7268485997108
+      ],
+      "accepted_internal_captures": 3,
+      "requested_internal_captures": 4,
+      "created": "2026-08-10T11:37:06"
+    },
+    {
+      "shoulder_offset_deg": 0.22159743324911574,
+      "elbow_offset_deg": -0.14817733799858956,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.378402566750886,
+      "reference_raw_elbow_deg": -137.65182266200142,
+      "upper_length_px_mean": 167.46189961193895,
+      "upper_length_px_std": 0.7754266296705686,
+      "fore_length_px_mean": 174.47383454156207,
+      "fore_length_px_std": 0.27002314367305885,
+      "reference_base_px": [
+        190.100782210369,
+        321.0615502536376
+      ],
+      "reference_elbow_px": [
+        280.17785384993294,
+        180.0291190535513
+      ],
+      "reference_wrist_px": [
+        309.691165585283,
+        351.91037865330304
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:15"
+    },
+    {
+      "shoulder_offset_deg": 0.0391506123860097,
+      "elbow_offset_deg": -0.07053977761862029,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.560849387614,
+      "reference_raw_elbow_deg": -137.7294602223814,
+      "upper_length_px_mean": 167.1142690116477,
+      "upper_length_px_std": 0.5055973717389678,
+      "fore_length_px_mean": 174.4374434325974,
+      "fore_length_px_std": 0.6247287088364825,
+      "reference_base_px": [
+        190.0519404628251,
+        320.6785446402342
+      ],
+      "reference_elbow_px": [
+        279.93997082397345,
+        179.56241504822728
+      ],
+      "reference_wrist_px": [
+        309.5573167952077,
+        351.3725090716256
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:24"
+    },
+    {
+      "shoulder_offset_deg": -0.030564556987172864,
+      "elbow_offset_deg": -0.10674212303314334,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.630564556987174,
+      "reference_raw_elbow_deg": -137.69325787696687,
+      "upper_length_px_mean": 166.69483300081146,
+      "upper_length_px_std": 0.6457697097860627,
+      "fore_length_px_mean": 174.18842044356185,
+      "fore_length_px_std": 0.4027671847425468,
+      "reference_base_px": [
+        190.40296589147525,
+        320.7357754009525
+      ],
+      "reference_elbow_px": [
+        279.6326187455129,
+        179.90841743329827
+      ],
+      "reference_wrist_px": [
+        309.644951821814,
+        351.45030255302817
+      ],
+      "accepted_internal_captures": 5,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:33"
+    },
+    {
+      "shoulder_offset_deg": 0.04633226846448224,
+      "elbow_offset_deg": -0.06049354007481611,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.55366773153552,
+      "reference_raw_elbow_deg": -137.7395064599252,
+      "upper_length_px_mean": 167.06153402878792,
+      "upper_length_px_std": 1.9881512608253942,
+      "fore_length_px_mean": 174.69711672408312,
+      "fore_length_px_std": 0.7108004593425775,
+      "reference_base_px": [
+        190.36242599395501,
+        320.80892865511333
+      ],
+      "reference_elbow_px": [
+        280.077102317899,
+        179.66713751690884
+      ],
+      "reference_wrist_px": [
+        309.92019593221596,
+        351.66865545055543
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:42"
+    }
+  ],
+  "history_all_attempts": [
+    {
+      "shoulder_offset_deg": -0.0073905305756056805,
+      "elbow_offset_deg": -0.0521372447840065,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.60739053057561,
+      "reference_raw_elbow_deg": -137.747862755216,
+      "upper_length_px_mean": 167.31935800594607,
+      "upper_length_px_std": 0.018458863553935438,
+      "fore_length_px_mean": 174.26999207988345,
+      "fore_length_px_std": 0.14335489782607042,
+      "reference_base_px": [
+        190.2777479092822,
+        321.1459585878981
+      ],
+      "reference_elbow_px": [
+        279.92375713558994,
+        180.1418508441076
+      ],
+      "reference_wrist_px": [
+        309.6395785867346,
+        351.7268485997108
+      ],
+      "accepted_internal_captures": 3,
+      "requested_internal_captures": 4,
+      "created": "2026-08-10T11:37:06"
+    },
+    {
+      "shoulder_offset_deg": 0.22159743324911574,
+      "elbow_offset_deg": -0.14817733799858956,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.378402566750886,
+      "reference_raw_elbow_deg": -137.65182266200142,
+      "upper_length_px_mean": 167.46189961193895,
+      "upper_length_px_std": 0.7754266296705686,
+      "fore_length_px_mean": 174.47383454156207,
+      "fore_length_px_std": 0.27002314367305885,
+      "reference_base_px": [
+        190.100782210369,
+        321.0615502536376
+      ],
+      "reference_elbow_px": [
+        280.17785384993294,
+        180.0291190535513
+      ],
+      "reference_wrist_px": [
+        309.691165585283,
+        351.91037865330304
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:15"
+    },
+    {
+      "shoulder_offset_deg": 0.0391506123860097,
+      "elbow_offset_deg": -0.07053977761862029,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.560849387614,
+      "reference_raw_elbow_deg": -137.7294602223814,
+      "upper_length_px_mean": 167.1142690116477,
+      "upper_length_px_std": 0.5055973717389678,
+      "fore_length_px_mean": 174.4374434325974,
+      "fore_length_px_std": 0.6247287088364825,
+      "reference_base_px": [
+        190.0519404628251,
+        320.6785446402342
+      ],
+      "reference_elbow_px": [
+        279.93997082397345,
+        179.56241504822728
+      ],
+      "reference_wrist_px": [
+        309.5573167952077,
+        351.3725090716256
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:24"
+    },
+    {
+      "shoulder_offset_deg": -0.030564556987172864,
+      "elbow_offset_deg": -0.10674212303314334,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.630564556987174,
+      "reference_raw_elbow_deg": -137.69325787696687,
+      "upper_length_px_mean": 166.69483300081146,
+      "upper_length_px_std": 0.6457697097860627,
+      "fore_length_px_mean": 174.18842044356185,
+      "fore_length_px_std": 0.4027671847425468,
+      "reference_base_px": [
+        190.40296589147525,
+        320.7357754009525
+      ],
+      "reference_elbow_px": [
+        279.6326187455129,
+        179.90841743329827
+      ],
+      "reference_wrist_px": [
+        309.644951821814,
+        351.45030255302817
+      ],
+      "accepted_internal_captures": 5,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:33"
+    },
+    {
+      "shoulder_offset_deg": 0.04633226846448224,
+      "elbow_offset_deg": -0.06049354007481611,
+      "reference_shoulder_deg": 57.6,
+      "reference_elbow_deg": -137.8,
+      "reference_raw_shoulder_deg": 57.55366773153552,
+      "reference_raw_elbow_deg": -137.7395064599252,
+      "upper_length_px_mean": 167.06153402878792,
+      "upper_length_px_std": 1.9881512608253942,
+      "fore_length_px_mean": 174.69711672408312,
+      "fore_length_px_std": 0.7108004593425775,
+      "reference_base_px": [
+        190.36242599395501,
+        320.80892865511333
+      ],
+      "reference_elbow_px": [
+        280.077102317899,
+        179.66713751690884
+      ],
+      "reference_wrist_px": [
+        309.92019593221596,
+        351.66865545055543
+      ],
+      "accepted_internal_captures": 4,
+      "requested_internal_captures": 5,
+      "created": "2026-08-10T11:37:42"
+    }
+  ],
+  "accepted_repeat_count": 5,
+  "rejected_repeat_count": 0,
+  "created": "2026-08-10T11:37:42",
+  "midpoint_target_raw_shoulder_deg": 58.025000000000006,
+  "midpoint_target_raw_elbow_deg": -137.345
+}
