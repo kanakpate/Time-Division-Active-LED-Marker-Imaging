@@ -1,0 +1,69 @@
+{
+  "motor": "B",
+  "calibrated_at": "2026-08-10T11:41:46",
+  "reference_elbow_deg": -137.5884915926324,
+  "tolerance_deg": 1.5,
+  "direction_identification": "signed median of three settled valid samples per physical command",
+  "up": {
+    "direction": "R",
+    "speed": 50,
+    "duration_ms": 120,
+    "deg_per_ms": 0.07514241225649414,
+    "sample_delta_deg": 4.096006608888558,
+    "gain_method": "median of all valid abs(delta)/duration samples",
+    "valid_samples": [
+      {
+        "duration_ms": 40,
+        "delta_deg": 3.0056964902597656,
+        "shoulder_delta_deg": -0.164935013250755,
+        "deg_per_ms": 0.07514241225649414
+      },
+      {
+        "duration_ms": 55,
+        "delta_deg": 4.096006608888558,
+        "shoulder_delta_deg": -0.017665971279626547,
+        "deg_per_ms": 0.07447284743433742
+      },
+      {
+        "duration_ms": 70,
+        "delta_deg": 6.652006859006406,
+        "shoulder_delta_deg": -0.502065286157773,
+        "deg_per_ms": 0.09502866941437722
+      }
+    ],
+    "valid_sample_count": 3,
+    "sign_consistency": 1.0,
+    "label": "up"
+  },
+  "down": {
+    "direction": "F",
+    "speed": 50,
+    "duration_ms": 40,
+    "deg_per_ms": 0.1384799385862948,
+    "sample_delta_deg": -5.539197543451792,
+    "gain_method": "median of all valid abs(delta)/duration samples",
+    "valid_samples": [
+      {
+        "duration_ms": 25,
+        "delta_deg": -4.23554340811944,
+        "shoulder_delta_deg": 0.2424189995295194,
+        "deg_per_ms": 0.1694217363247776
+      },
+      {
+        "duration_ms": 40,
+        "delta_deg": -5.539197543451792,
+        "shoulder_delta_deg": 0.2883081060379311,
+        "deg_per_ms": 0.1384799385862948
+      },
+      {
+        "duration_ms": 55,
+        "delta_deg": -5.707361000731623,
+        "shoulder_delta_deg": 0.2058004402221627,
+        "deg_per_ms": 0.10377020001330224
+      }
+    ],
+    "valid_sample_count": 3,
+    "sign_consistency": 1.0,
+    "label": "down"
+  }
+}

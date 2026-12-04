@@ -1,0 +1,23 @@
+{
+  "requested_n": 50,
+  "measured_n": 50,
+  "accepted_n": 48,
+  "rejected_n": 2,
+  "acceptance_rate": 0.96,
+  "shoulder_sd_deg": 0.1775036633499655,
+  "elbow_sd_deg": 0.22035297145456031,
+  "upper_sd_px": 1.2984895079162662,
+  "forearm_sd_px": 0.7094069131797438,
+  "shoulder_mean_deg": 58.378316176851875,
+  "elbow_mean_deg": -137.63318657546426,
+  "filter_link_rel_tol": 0.05,
+  "filter_mad_z": 3.5,
+  "saved_at": "2026-08-06T12:21:56",
+  "pass_acceptance_rate": true,
+  "pass_shoulder_sd": true,
+  "pass_elbow_sd": true,
+  "pass_upper_sd": true,
+  "pass_forearm_sd": true,
+  "overall_pass": true,
+  "csv": "static_repeatability_20260806_122156.csv"
+}

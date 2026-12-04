@@ -1,0 +1,246 @@
+{
+  "generated_at_utc": "2026-12-04T16:20:44.943036+00:00",
+  "repo": "G:\\PaperSubmissions2026\\RobotArmsTime-DivisionLED-Markers\\_gh_work",
+  "command": "python analysis/regenerate_manuscript_outputs.py",
+  "immutable_sources_only": true,
+  "table2": {
+    "table": 2,
+    "title": "Stationary vision-measurement repeatability",
+    "units": {
+      "angles": "deg",
+      "link_lengths": "px"
+    },
+    "source": {
+      "csv": "data/Option11/static_repeatability_20260806_122156.csv",
+      "json": "data/Option11/static_repeatability_20260806_122156.json",
+      "sha256_csv": "b7550f40cbd61c21a4754fd599e6a6b25a994339747267c949894a4529a63f59",
+      "sha256_json": "3d895df774552879f41285499c1277fa722898400c7159f89c4df6789b937311"
+    },
+    "n_requested": 50,
+    "n_accepted": 48,
+    "n_rejected": 2,
+    "rejection_breakdown": {
+      "shoulder_MAD": 2
+    },
+    "columns_used": {
+      "shoulder": "shoulder_deg",
+      "elbow": "elbow_deg",
+      "upper": "upper_px",
+      "fore": "forearm_px"
+    },
+    "accepted_shoulder_mean_deg": 58.378316176851875,
+    "accepted_shoulder_sd_deg": 0.1775036633499655,
+    "accepted_elbow_mean_deg": -137.63318657546426,
+    "accepted_elbow_sd_deg": 0.22035297145456031,
+    "accepted_upper_mean_px": 175.7537991528635,
+    "accepted_upper_sd_px": 1.2984895079162662,
+    "accepted_fore_mean_px": 178.07990418040427,
+    "accepted_fore_sd_px": 0.7094069131797438,
+    "json_sidecar": {
+      "requested_n": 50,
+      "accepted_n": 48,
+      "shoulder_sd_deg": 0.1775036633499655,
+      "elbow_sd_deg": 0.22035297145456031,
+      "upper_sd_px": 1.2984895079162662,
+      "forearm_sd_px": 0.7094069131797438
+    },
+    "manuscript_reported": {
+      "accepted_n": 44,
+      "elbow_sd_deg": 0.167,
+      "shoulder_sd_deg": 0.133
+    },
+    "reconciliation": {
+      "verdict": "Immutable Option 11 CSV/JSON give 48/50 accepted with elbow SD=0.220\u00b0 and shoulder SD=0.178\u00b0. The manuscript text (44/50, elbow 0.167\u00b0, shoulder 0.133\u00b0) does not match this source file. Prefer the CSV/JSON values for any revision, or locate a different immutable log if the manuscript reflects a later filter pass not present in this repository."
+    },
+    "notes": "Report accepted-sample SD alongside all requested attempts and rejection breakdown. Tolerance basis comments that still cite 0.22\u00b0 match this CSV; comments/manuscript citing 0.167\u00b0 need an alternate source or correction."
+  },
+  "table3": {
+    "table": 3,
+    "title": "Bidirectional elbow pulse-response calibration",
+    "source": {
+      "json": "data/Option16/elbow_pulse_model.json",
+      "sha256": "ad5af98b9e9eea62ab9b097add2c40feaaea3dae4c1c91a5c56e638f278d17b9"
+    },
+    "pwm_percent": 50,
+    "up": {
+      "direction": "R",
+      "n_valid": 3,
+      "gain_deg_per_ms": 0.07514241225649414,
+      "sign_consistency": 1.0
+    },
+    "down": {
+      "direction": "F",
+      "n_valid": 3,
+      "gain_deg_per_ms": 0.1384799385862948,
+      "sign_consistency": 1.0
+    },
+    "units": {
+      "gain": "deg/ms",
+      "delta": "deg",
+      "duration": "ms"
+    }
+  },
+  "table4": {
+    "table": 4,
+    "title": "Fixed-pulse open-loop repeatability of PRB50,40",
+    "source": {
+      "csv": "data/Option25/selected_repeatability_20260811_110903.csv",
+      "sha256": "727e817dec210ece936d572db7eba7d1a074292ed600331b764cd0dbcac65257",
+      "declared_command": "PRB50,40",
+      "declared_condition": "motor B, direction R, PWM 50%, 40 ms, 10 repeats"
+    },
+    "n_rows": 10,
+    "n_valid": 10,
+    "commands_observed": [
+      "PRB50,40"
+    ],
+    "command_matches_declared": true,
+    "elbow_displacement_deg": {
+      "mean": 2.4334931142,
+      "sd": 0.7431060928464788,
+      "min": 1.42209937,
+      "max": 3.730682852,
+      "cv_percent": 30.536601419181398,
+      "mae_abs": 2.4334931142
+    },
+    "shoulder_cross_displacement_deg": {
+      "mean": -0.08531266380000001,
+      "sd": 0.35410125273003573,
+      "min": -0.510045975,
+      "max": 0.745938131,
+      "max_abs": 0.745938131,
+      "value_at_max_abs": 0.745938131,
+      "trial7_signed": -0.510045975,
+      "trial7_abs": 0.510045975
+    },
+    "reconciliation": {
+      "manuscript_text_max_abs_shoulder_deg": 0.51,
+      "manuscript_table_row_shows": 0.746,
+      "from_csv_max_abs_cross_joint_deg": 0.745938131,
+      "from_csv_max_signed_cross_joint_deg": 0.745938131,
+      "from_csv_min_signed_cross_joint_deg": -0.510045975,
+      "verdict": "Use max abs(cross_joint_displacement_deg)=0.746\u00b0 as the correct maximum absolute shoulder displacement from the immutable CSV. The results-text value 0.510\u00b0 equals abs(trial 7 cross_joint)=0.510045975\u00b0 and is not the maximum across the ten trials. Manuscript text should be corrected to 0.746\u00b0 (or equivalently report the signed range [-0.510, +0.746]\u00b0)."
+    },
+    "units": "deg"
+  },
+  "table5": {
+    "table": 5,
+    "title": "Matched open-loop vs vision-corrected positioning",
+    "source": {
+      "csv": "data/Option23/open_vs_feedback_20260810_123915.csv",
+      "sha256": "bf9e71a35b025be4c67abc127805aa1b818b96ab519c4fdf761bdda67e9710df",
+      "declared_target": "+10\u00b0 relative to saved mechanical mid-point / reference",
+      "declared_feedforward": "PRB50,93"
+    },
+    "panel_b": {
+      "n_matched_pairs": 10,
+      "denominator_definition": "Success rate = count(abs(final_error_deg) <= 0.75\u00b0) / n matched completed pairs present in the immutable CSV. No post-motion failures are present in this historical file; all 20 method rows have final endpoints.",
+      "open_loop": {
+        "mae_deg": 2.2971919296,
+        "mae_bootstrap_95ci": [
+          1.9844999782,
+          2.6304479843
+        ],
+        "rmse_deg": 2.3560263820131544,
+        "max_abs_error_deg": 3.37354301,
+        "within_tolerance_n": 0,
+        "within_tolerance_rate": 0.0,
+        "within_tolerance_wilson_95ci": [
+          0.0,
+          0.2775401687666166
+        ],
+        "mean_command_to_final_measurement_s": 5.7064321
+      },
+      "vision_corrected": {
+        "mae_deg": 0.4335041887,
+        "mae_rounded_3dp": 0.434,
+        "mae_rounded_4dp": 0.4335,
+        "mae_bootstrap_95ci": [
+          0.26105527500000003,
+          0.6338121801
+        ],
+        "rmse_deg": 0.5289139259084337,
+        "max_abs_error_deg": 1.070841711,
+        "within_tolerance_n": 8,
+        "within_tolerance_rate": 0.8,
+        "within_tolerance_wilson_95ci": [
+          0.49015684672072335,
+          0.9433190520193067
+        ],
+        "mean_correction_pulses": 1.5,
+        "mean_command_to_final_measurement_s": 13.2148821
+      },
+      "mae_reduction_percent": 81.1289521300258,
+      "paired_effect": {
+        "mean_paired_reduction_deg": 1.8636877409000001,
+        "bootstrap_95ci_low": 1.4991331774,
+        "bootstrap_95ci_high": 2.2667004301,
+        "n_pairs": 10,
+        "method": "percentile bootstrap of paired (open-vision) absolute-error differences, n_boot=5000, seed=23"
+      },
+      "pairs_with_vision_abs_error_smaller": 10,
+      "exact_sign_test_note": "With N=10 and all pairs improved on absolute error, an exact sign test is exploratory only for this pilot and is not presented as confirmatory inference.",
+      "rounding_reconciliation": {
+        "manuscript_text_corrected_mae": 0.434,
+        "manuscript_table_abs_error_mean_printed": 0.4334,
+        "full_precision_mae_deg": 0.4335041887,
+        "rounded_3dp": 0.434,
+        "rounded_4dp": 0.4335,
+        "verdict": "Full-precision vision MAE = 0.4335041887\u00b0. Rounded to 4 d.p. = 0.4335\u00b0; rounded to 3 d.p. = 0.434\u00b0. The manuscript text value 0.434\u00b0 is justified by ordinary 3-decimal rounding of 0.433504\u2026. The printed table value 0.4334\u00b0 is a slightly inconsistent 4-digit display (true 4 d.p. is 0.4335\u00b0). Prefer 0.4335\u00b0 (4 d.p.) or 0.434\u00b0 (3 d.p.)."
+      },
+      "feedforward_commands_observed": [
+        "PRB50,93"
+      ],
+      "pair_orders_observed": [
+        "Open \u2192 Vision",
+        "Vision \u2192 Open"
+      ],
+      "declared_vs_actual": {
+        "offset_deg_all_10": true,
+        "ff_all_PRB50_93": true,
+        "missing_endpoint_rows": 0
+      },
+      "timing": {
+        "csv_field": "settling_time_s",
+        "recommended_name": "command_to_final_measurement_elapsed_s",
+        "semantics_confirmed": "In Option 23 code, settling_time_s = perf_counter() from issuance of the initial feed-forward command until after final verification capture and circular-metric computation immediately before the CSV row is assembled. It therefore includes host image processing, correction-loop work, and optional endpoint calculations \u2014 not motor-on time alone.",
+        "available_separate_fields_in_csv": [
+          "ff_duration_ms (commanded initial pulse width)",
+          "feedback_duration_s (vision trim loop duration only)",
+          "settling_time_s (end-to-end command-to-final-measurement)"
+        ],
+        "not_separately_instrumented_in_this_log": [
+          "deliberate post-pulse wait alone",
+          "capture/validation alone",
+          "ESP32 LED/motor actuation wall time separate from host processing"
+        ],
+        "open_mean_s": 5.7064321,
+        "vision_mean_s": 13.2148821,
+        "mean_increase_s": 7.508450000000001
+      },
+      "geometry_claim_binding": "Optical angles in this CSV are camera-plane self-referenced measurements under the fixed-view setup used for the run. Plane-mm fields are FALSE throughout, so claims remain image-plane / relative-angle claims, not metrically calibrated camera-to-world angles.",
+      "host_vs_esp32": "Host PC performs image processing and control decisions; ESP32 performs LED TDM and motor pulse actuation. This log does not split those latencies into separate columns.",
+      "manuscript_checklist": {
+        "hundred_elbow_target_table_entry": "Manuscript table text '100 elbow target; 10 matched...' appears to be a corrupted / OCR-like phrasing of '+10\u00b0 elbow target'. Regenerated summary uses offset_deg=10 from the CSV.",
+        "repository_url": "not present as a verified field in the immutable result CSVs; check the rendered Word/PDF manually",
+        "figure_4": "regenerated SVG/CSV written beside this summary"
+      }
+    },
+    "missing_endpoint_rows": [],
+    "panel_a_trials_path": "analysis/regenerated/table5_panel_a_trials.csv"
+  },
+  "manuscript_hygiene": {
+    "target_definition": "+10\u00b0 relative to the saved reference / mechanical mid-point (offset_deg=10 in Option 23 CSV)",
+    "settling_time_rename": "Use 'command-to-final-measurement elapsed time' for settling_time_s",
+    "table_entry_100_elbow_target": "Treat as typo/corruption of '+10\u00b0 elbow target'",
+    "optical_geometry_binding": "Near-frontoparallel / fixed-view self-referenced image-plane angles; plane_mm_available=FALSE in published Option 23 CSV",
+    "repository_url": "Verify manually in rendered DOCX/PDF; not recoverable from result CSVs",
+    "word_equations": "Verify manually in DOCX; regenerator does not rewrite Word equations",
+    "figure_citations": "Fig. 4 regenerated from Option 23 CSV; replace manuscript figure with analysis/regenerated/figure4_trial_abs_errors.svg when revising"
+  },
+  "provenance": {
+    "git_commit_for_published_csvs": "unresolved",
+    "firmware_flash_identity": "unresolved",
+    "note": "See P0_Provenance_and_Protocol.md"
+  }
+}

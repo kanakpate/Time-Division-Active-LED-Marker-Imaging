@@ -1,0 +1,206 @@
+{
+  "title": "Vision-guided PWM pulse PoC \u2014 final parameter set",
+  "updated_at": "2026-08-10T11:43:13",
+  "purpose": "Quick reuse for experiments and IEEE paper reporting",
+  "error_definition": {
+    "formula": "error = wrap_deg(target_angle - measured_angle)",
+    "measured_elbow_angle": "wrap( angle(elbow->wrist) - angle(base->elbow) ) + elbow_offset",
+    "units": "degrees in calibrated joint convention (not pixel error)",
+    "acceptance_tolerance_deg": 1.5,
+    "hold_deadband_deg": 2.5,
+    "note": "Blue LED overlay tracks pixels; reported error is angular target mismatch."
+  },
+  "poc_findings_motivating_paper": [
+    "Gravity asymmetry: upward elbow moves need much longer/higher-energy PWM pulses than downward moves.",
+    "Auto-probe measured unequal deg/ms gains for PRB (up) vs PFB (down); both duration and PWM must be tuned.",
+    "Single-camera three-LED TDM vision is sufficient for pulse-based feedback but elbow angle couples all three markers.",
+    "Vision-supervised hold with deadband avoids continuous motor energization while limiting sag.",
+    "Pixel overlay accuracy does not guarantee small angular error; calibration frame and pulse dynamics dominate endpoint error."
+  ],
+  "hardware": {
+    "camera_id": 0,
+    "serial_port": "COM6",
+    "baud_rate": 115200,
+    "frame_size": [
+      640,
+      480
+    ],
+    "markers": {
+      "C": "base/shoulder pivot",
+      "B": "elbow",
+      "A": "wrist"
+    },
+    "motors": {
+      "A": "shoulder",
+      "B": "elbow"
+    }
+  },
+  "vision_parameters": {
+    "measurement_cycles": 3,
+    "min_valid_cycles": 2,
+    "hold_measurement_cycles": 1,
+    "max_link_length_rel_error": 0.25,
+    "live_detect_samples": 3,
+    "live_stability_window": 4,
+    "live_position_deadband_px": 6,
+    "upper_link_px_mean": 167.13037873182643,
+    "forearm_link_px_mean": 174.41336144433757
+  },
+  "manual_seed_commands": {
+    "up_against_gravity": "PRB50,100",
+    "down_with_gravity": "PFB50,30",
+    "source": "Initial bench tuning (Okcode/SpedUp_Down.txt)"
+  },
+  "learned_elbow_pulse_model": {
+    "motor": "B",
+    "calibrated_at": "2026-08-10T11:41:46",
+    "reference_elbow_deg": -137.5884915926324,
+    "tolerance_deg": 1.5,
+    "direction_identification": "signed median of three settled valid samples per physical command",
+    "up": {
+      "direction": "R",
+      "speed": 50,
+      "duration_ms": 120,
+      "deg_per_ms": 0.07514241225649414,
+      "sample_delta_deg": 4.096006608888558,
+      "gain_method": "median of all valid abs(delta)/duration samples",
+      "valid_samples": [
+        {
+          "duration_ms": 40,
+          "delta_deg": 3.0056964902597656,
+          "shoulder_delta_deg": -0.164935013250755,
+          "deg_per_ms": 0.07514241225649414
+        },
+        {
+          "duration_ms": 55,
+          "delta_deg": 4.096006608888558,
+          "shoulder_delta_deg": -0.017665971279626547,
+          "deg_per_ms": 0.07447284743433742
+        },
+        {
+          "duration_ms": 70,
+          "delta_deg": 6.652006859006406,
+          "shoulder_delta_deg": -0.502065286157773,
+          "deg_per_ms": 0.09502866941437722
+        }
+      ],
+      "valid_sample_count": 3,
+      "sign_consistency": 1.0,
+      "label": "up"
+    },
+    "down": {
+      "direction": "F",
+      "speed": 50,
+      "duration_ms": 40,
+      "deg_per_ms": 0.1384799385862948,
+      "sample_delta_deg": -5.539197543451792,
+      "gain_method": "median of all valid abs(delta)/duration samples",
+      "valid_samples": [
+        {
+          "duration_ms": 25,
+          "delta_deg": -4.23554340811944,
+          "shoulder_delta_deg": 0.2424189995295194,
+          "deg_per_ms": 0.1694217363247776
+        },
+        {
+          "duration_ms": 40,
+          "delta_deg": -5.539197543451792,
+          "shoulder_delta_deg": 0.2883081060379311,
+          "deg_per_ms": 0.1384799385862948
+        },
+        {
+          "duration_ms": 55,
+          "delta_deg": -5.707361000731623,
+          "shoulder_delta_deg": 0.2058004402221627,
+          "deg_per_ms": 0.10377020001330224
+        }
+      ],
+      "valid_sample_count": 3,
+      "sign_consistency": 1.0,
+      "label": "down"
+    }
+  },
+  "recommended_commands": {
+    "up": "PRB50,120",
+    "down": "PFB50,40",
+    "estimated_for_15deg_step": {
+      "up": "PRB50,199",
+      "down": "PFB50,108"
+    },
+    "gain_ratio_up_over_down": 0.54
+  },
+  "control_parameters": {
+    "poc_cycles": 5,
+    "poc_hold_seconds": 5.0,
+    "poc_tolerance_deg": 1.5,
+    "gravity_angle_tolerance_deg": 2.5,
+    "probe_speed_pwm": 50,
+    "probe_start_ms": 25,
+    "probe_step_ms": 15,
+    "pulse_min_ms": 15,
+    "pulse_max_ms": 220,
+    "pwm_min": 35,
+    "pwm_max": 80
+  },
+  "paper_experiments": [
+    {
+      "id": "E1",
+      "title": "Gravity asymmetry quantification",
+      "menu_option": 16,
+      "procedure": "Auto-probe PRB/PFB; report deg/ms, recommended ms for 15 deg step, gain ratio.",
+      "metrics": [
+        "deg_per_ms_up",
+        "deg_per_ms_down",
+        "gain_ratio",
+        "PRB/PFB commands"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Auto-cal vs manual seed convergence",
+      "menu_option": "16 vs 17",
+      "procedure": "Compare option 16 learned commands with manual PRB50,100 / PFB50,30 seeds over 5 cycles.",
+      "metrics": [
+        "endpoint_MAE_deg",
+        "final_PWM_ms",
+        "corrections_per_hold"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Vision repeatability baseline",
+      "menu_option": 11,
+      "procedure": "Arm stationary; record shoulder/elbow SD to separate vision noise from mechanical error.",
+      "metrics": [
+        "shoulder_SD_deg",
+        "elbow_SD_deg"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Pulse-only hold vs continuous PWM",
+      "menu_option": "10 vs 12",
+      "procedure": "Hold endpoint with vision pulses (10) vs brief continuous H command (12); compare drift. Both modes now auto-save angle CSV + RMS summary under experiment_data/.",
+      "metrics": [
+        "hold_error_RMS",
+        "motor_on_time_percent"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Overlay vs control angle consistency",
+      "menu_option": "6 + 16",
+      "procedure": "Verify blue triangle tracks LEDs while logging angular error during PoC moves.",
+      "metrics": [
+        "pixel_deadband_px",
+        "angular_error_deg"
+      ]
+    }
+  ],
+  "quick_start": {
+    "1_calibrate_pose": "Menu 1 \u2014 set known reference pose",
+    "2_run_poc": "Menu 16 \u2014 auto-calibrate + 5 up/down cycles with live camera",
+    "3_export_params": "Menu 18 \u2014 refresh poc_final_parameters.json",
+    "4_manual_test": "Menu 7 \u2014 send recommended_commands up/down"
+  }
+}

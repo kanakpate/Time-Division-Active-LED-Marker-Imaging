@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="20" text-anchor="middle" font-size="14" font-family="Segoe UI, Arial">Figure 4 (regenerated): matched absolute errors</text>
+<line x1="60" y1="30" x2="60" y2="370" stroke="#333"/>
+<line x1="60" y1="370" x2="700" y2="370" stroke="#333"/>
+<line x1="60" y1="301.28346633464685" x2="700" y2="301.28346633464685" stroke="#c00" stroke-dasharray="6,4"/>
+<text x="696" y="297.28346633464685" text-anchor="end" font-size="11" fill="#c00" font-family="Segoe UI, Arial">±0.75°</text>
+<rect x="67.6" y="137.2987980345652" width="22.4" height="232.7012019654348" fill="#4C78A8"/>
+<rect x="94.0" y="360.11313302816427" width="22.4" height="9.88686697183573" fill="#F58518"/>
+<text x="92.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">1</text>
+<rect x="131.6" y="148.1046660927126" width="22.4" height="221.8953339072874" fill="#4C78A8"/>
+<rect x="158.0" y="342.756257150981" width="22.4" height="27.243742849018986" fill="#F58518"/>
+<text x="156.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">2</text>
+<rect x="195.6" y="201.66506249356033" width="22.4" height="168.33493750643967" fill="#4C78A8"/>
+<rect x="222.0" y="334.81171742669113" width="22.4" height="35.18828257330887" fill="#F58518"/>
+<text x="220.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">3</text>
+<rect x="259.6" y="157.84434545620877" width="22.4" height="212.15565454379123" fill="#4C78A8"/>
+<rect x="286.0" y="271.88729268773886" width="22.4" height="98.11270731226114" fill="#F58518"/>
+<text x="284.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">4</text>
+<rect x="323.6" y="214.45016700706003" width="22.4" height="155.54983299293997" fill="#4C78A8"/>
+<rect x="350.0" y="319.6103931774899" width="22.4" height="50.389606822510075" fill="#F58518"/>
+<text x="348.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">5</text>
+<rect x="387.6" y="119.85805335317727" width="22.4" height="250.14194664682273" fill="#4C78A8"/>
+<rect x="414.0" y="355.1688795707556" width="22.4" height="14.831120429244379" fill="#F58518"/>
+<text x="412.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">6</text>
+<rect x="451.6" y="157.43204799503548" width="22.4" height="212.56795200496452" fill="#4C78A8"/>
+<rect x="478.0" y="325.7962285095418" width="22.4" height="44.20377149045822" fill="#F58518"/>
+<text x="476.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">7</text>
+<rect x="515.6" y="238.63814030234158" width="22.4" height="131.36185969765842" fill="#4C78A8"/>
+<rect x="542.0" y="359.88222476846653" width="22.4" height="10.117775231533471" fill="#F58518"/>
+<text x="540.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">8</text>
+<rect x="579.6" y="60.909090909090956" width="22.4" height="309.09090909090907" fill="#4C78A8"/>
+<rect x="606.0" y="341.06225633846435" width="22.4" height="28.93774366153565" fill="#F58518"/>
+<text x="604.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">9</text>
+<rect x="643.6" y="159.06540747443495" width="22.4" height="210.93459252556505" fill="#4C78A8"/>
+<rect x="670.0" y="291.72621498337116" width="22.4" height="78.27378501662884" fill="#F58518"/>
+<text x="668.0" y="388" text-anchor="middle" font-size="11" font-family="Segoe UI, Arial">10</text>
+<text x="50" y="42" text-anchor="end" font-size="11" font-family="Segoe UI, Arial">3.71</text>
+<text x="50" y="370" text-anchor="end" font-size="11" font-family="Segoe UI, Arial">0</text>
+<text x="60" y="410" font-size="12" font-family="Segoe UI, Arial">Blue=open-loop, orange=vision-corrected; y = absolute final error (deg)</text>
+</svg>

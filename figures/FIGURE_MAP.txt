@@ -1,0 +1,20 @@
+Manuscript figure mapping
+=========================
+
+Fig. 1  LED marker geometry
+        Fig1_LED_marker_geometry.svg
+        (from Results/Figures/Figure2_LED_marker_geometry.svg)
+
+Fig. 2  Experimental setup photograph
+        Fig2_experimental_setup.jpg
+        Fig2_experimental_setup.svg
+
+Fig. 3  Fixed-pulse open-loop repeatability
+        Fig3_fixed_pulse_repeatability.svg
+
+Fig. 4  Matched absolute errors (open vs vision)
+        PREFERRED for revision:
+          Fig4_matched_absolute_errors_regenerated.svg
+          Fig4_matched_absolute_errors_data.csv
+        ORIGINAL manuscript asset:
+          Fig4_matched_absolute_errors_original.svg
